@@ -17,3 +17,5 @@ Beispiele:
 
 Funktionsmodell:
 ![image](https://user-images.githubusercontent.com/38561704/222568415-825febe9-8821-4d51-8717-85b1e6927bb6.png)
+
+
